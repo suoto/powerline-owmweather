@@ -35,7 +35,7 @@ _TEMPERATURE_UNITS_REPRESENTATION = {
 
 
 class WeatherSegment(KwThreadedSegment):
-    update_interval = 5*60
+    update_interval = 5 * 60
     _state = {}
 
     @staticmethod
@@ -95,7 +95,7 @@ class WeatherSegment(KwThreadedSegment):
         units="C",
     ):
 
-        state, time_to_update = state
+        state, time_until_update = state
 
         if state:
             condition = state["condition"]
@@ -176,7 +176,7 @@ class WeatherSegment(KwThreadedSegment):
 
             #  segments.append(
             #      {
-            #          "contents": " %d" % time_to_update,
+            #          "contents": " (%d)" % time_until_update,
             #          "highlight_groups": ["owmweather", "owmweather", "owmweather",],
             #          "divider_highlight_group": "owmweather_divider",
             #      }
