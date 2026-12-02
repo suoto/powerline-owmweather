@@ -79,6 +79,7 @@ class WeatherSegment(KwThreadedSegment):
         openweathermap_api_key=None,
         condition_as_icon=True,
         humidity_format="{humidity:.0f}",
+        icon_set="emoji",
         location_query=None,
         post_condition="",
         post_humidity="",
@@ -105,7 +106,7 @@ class WeatherSegment(KwThreadedSegment):
                     "pre": pre_condition,
                     "post": post_condition,
                     "content": lambda: (
-                        getConditionIcon(**icon_info)
+                        getConditionIcon(icon_set=icon_set, **icon_info)
                         if condition_as_icon
                         else condition
                     ),

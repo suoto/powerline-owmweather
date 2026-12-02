@@ -66,6 +66,7 @@ The following optional `args` are available:
 | --- | --- | --- | --- |
 | `condition_as_icon` | boolean | If `true`, condition will be displayed as an icon (if one of known conditions).<br>If `false` condition will be displayed as a string | `true` |
 | `humidity_format` | string | A Python format string that accepts `humidity` as an argument | `"{humidity:.0f}"` |
+| `icon_set` | string | Icons to use when `condition_as_icon` is `true`.<br>Should be one of `"emoji"`, `"unicode"` (plain symbols), `"nerd_font"` (needs a [Nerd Font](https://www.nerdfonts.com/)) | `"emoji"` |
 | `location_query` | string | Location in format CITY, 2-LETTERS-COUNTRY-CODE | Retrived using IP geolocation | 
 | `post_condition` | string | String to append after `condition` | "" |
 | `post_humidity` | string | String to append after `humidity` | "" |
